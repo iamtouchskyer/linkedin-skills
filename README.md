@@ -1,65 +1,109 @@
-# LinkedIn Skills — Superpowers Marketplace Plugin
+# Marketing Skills — Superpowers Marketplace Plugin
 
-Complete LinkedIn content creation, personal branding, and growth skills for AI coding agents.
+Complete social media marketing skills for AI agents — 105 skills across 5 platforms.
 
 ## Installation
 
 ```bash
-# In Claude Code
-/install-plugin github:iamtouchskyer/linkedin-skills
+# In Claude Code — install all platforms
+/install-plugin github:iamtouchskyer/marketing-skills
 ```
 
-## Skills (21 total)
+## Platforms
 
-### 01 — Content Creation
-| Skill | Description |
-|-------|-------------|
-| `post-writing` | Feed post structure, HCIC framework, plain-text formatting |
-| `article-writing` | Long-form articles, formatting limitations, SEO |
-| `hook-techniques` | 7 hook types for opening lines, 210-char fold rule |
-| `hashtag-strategy` | Three-tier hashtag strategy, optimal 3-5 count |
-| `visual-content` | Image specs, carousel best practices, design tools |
+| Platform | Skills | Focus |
+|----------|--------|-------|
+| [LinkedIn](#linkedin) | 21 | B2B, professional networking, thought leadership |
+| [Twitter/X](#twitterx) | 21 | Real-time discourse, threads, rapid growth |
+| [YouTube](#youtube) | 21 | Long-form video, Shorts, SEO, thumbnails |
+| [Instagram](#instagram) | 21 | Visual content, Reels, Stories, aesthetics |
+| [TikTok](#tiktok) | 21 | Short-form video, trends, sounds, virality |
 
-### 02 — Personal Brand
-| Skill | Description |
-|-------|-------------|
-| `profile-optimization` | Headline, about, featured section, profile photo |
-| `positioning-strategy` | Niche selection, content pillars, differentiation |
-| `thought-leadership` | Original frameworks, opinion stacks, named models |
-| `personal-ip` | Visual identity, writing voice, signature formats |
+## Skill Categories (same across all platforms)
 
-### 03 — Engagement & Growth
-| Skill | Description |
-|-------|-------------|
-| `comment-strategy` | Strategic commenting for visibility and relationships |
-| `networking-tactics` | Connection requests, DM strategy, relationship building |
-| `algorithm-understanding` | Distribution funnel, ranking signals, what to avoid |
-| `publishing-timing` | Optimal days/times, frequency, first-hour protocol |
-| `engagement-sequences` | Daily engagement routines, pre/post-post rituals |
+Each platform has 21 skills organized in 5 categories:
 
-### 04 — Analytics
-| Skill | Description |
-|-------|-------------|
-| `linkedin-analytics` | Key metrics, where to find them, weekly review |
-| `content-performance` | A/B testing, content audits, format analysis |
-| `competitor-analysis` | Creator research, gap analysis, differentiation |
+| Category | Skills | Covers |
+|----------|--------|--------|
+| 01 — Content Creation | 5 | Platform-specific content formats, hooks, hashtags, visuals |
+| 02 — Personal Brand | 4 | Profile optimization, positioning, thought leadership, personal IP |
+| 03 — Engagement & Growth | 5 | Comments/replies, networking, algorithm, timing, daily routines |
+| 04 — Analytics | 3 | Platform analytics, content performance, competitor analysis |
+| 05 — Marketing | 4 | B2B/brand marketing, newsletters, lead gen, paid ads |
 
-### 05 — Marketing
-| Skill | Description |
-|-------|-------------|
-| `b2b-content-marketing` | Content-led growth, funnel alignment, case studies |
-| `newsletter-strategy` | Newsletter launch, edition structure, subscriber growth |
-| `lead-generation` | Inbound strategies, DM funnels, lead magnets |
-| `paid-advertising` | Ad formats, targeting, budgeting, Thought Leader Ads |
+---
 
-## Skill Dependencies
+## LinkedIn
 
-Skills reference each other via `Related Skills` sections. Key dependencies:
+| Category | Skills |
+|----------|--------|
+| Content Creation | `post-writing` · `article-writing` · `hook-techniques` · `hashtag-strategy` · `visual-content` |
+| Personal Brand | `profile-optimization` · `positioning-strategy` · `thought-leadership` · `personal-ip` |
+| Engagement & Growth | `comment-strategy` · `networking-tactics` · `algorithm-understanding` · `publishing-timing` · `engagement-sequences` |
+| Analytics | `linkedin-analytics` · `content-performance` · `competitor-analysis` |
+| Marketing | `b2b-content-marketing` · `newsletter-strategy` · `lead-generation` · `paid-advertising` |
 
-- `post-writing` is the foundation — most other skills reference it
-- `hook-techniques` and `hashtag-strategy` are required by `post-writing`
-- `positioning-strategy` is required by all personal brand skills
-- `algorithm-understanding` informs all engagement and timing decisions
+## Twitter/X
+
+| Category | Skills |
+|----------|--------|
+| Content Creation | `tweet-writing` · `thread-writing` · `hook-techniques` · `hashtag-strategy` · `visual-content` |
+| Personal Brand | `profile-optimization` · `positioning-strategy` · `thought-leadership` · `personal-ip` |
+| Engagement & Growth | `reply-strategy` · `networking-tactics` · `algorithm-understanding` · `publishing-timing` · `engagement-sequences` |
+| Analytics | `twitter-analytics` · `content-performance` · `competitor-analysis` |
+| Marketing | `b2b-content-marketing` · `newsletter-strategy` · `lead-generation` · `paid-advertising` |
+
+## YouTube
+
+| Category | Skills |
+|----------|--------|
+| Content Creation | `video-scripting` · `thumbnail-design` · `hook-techniques` · `seo-optimization` · `shorts-strategy` |
+| Personal Brand | `channel-optimization` · `positioning-strategy` · `thought-leadership` · `personal-ip` |
+| Engagement & Growth | `comment-strategy` · `collaboration-tactics` · `algorithm-understanding` · `publishing-timing` · `engagement-sequences` |
+| Analytics | `youtube-analytics` · `content-performance` · `competitor-analysis` |
+| Marketing | `b2b-content-marketing` · `newsletter-strategy` · `lead-generation` · `paid-advertising` |
+
+## Instagram
+
+| Category | Skills |
+|----------|--------|
+| Content Creation | `post-creation` · `reels-strategy` · `stories-strategy` · `hashtag-strategy` · `visual-content` |
+| Personal Brand | `profile-optimization` · `positioning-strategy` · `thought-leadership` · `personal-ip` |
+| Engagement & Growth | `comment-strategy` · `networking-tactics` · `algorithm-understanding` · `publishing-timing` · `engagement-sequences` |
+| Analytics | `instagram-analytics` · `content-performance` · `competitor-analysis` |
+| Marketing | `b2b-content-marketing` · `newsletter-strategy` · `lead-generation` · `paid-advertising` |
+
+## TikTok
+
+| Category | Skills |
+|----------|--------|
+| Content Creation | `video-creation` · `hook-techniques` · `sound-strategy` · `hashtag-strategy` · `visual-content` |
+| Personal Brand | `profile-optimization` · `positioning-strategy` · `thought-leadership` · `personal-ip` |
+| Engagement & Growth | `comment-strategy` · `collaboration-tactics` · `algorithm-understanding` · `publishing-timing` · `engagement-sequences` |
+| Analytics | `tiktok-analytics` · `content-performance` · `competitor-analysis` |
+| Marketing | `brand-content-marketing` · `creator-fund-strategy` · `lead-generation` · `paid-advertising` |
+
+## Architecture
+
+```
+skills/
+├── linkedin/          # 21 skills
+├── twitter/           # 21 skills
+├── youtube/           # 21 skills
+├── instagram/         # 21 skills
+└── tiktok/            # 21 skills
+    ├── 01-content-creation/
+    ├── 02-personal-brand/
+    ├── 03-engagement-growth/
+    ├── 04-analytics/
+    └── 05-marketing/
+```
+
+Each skill is a `SKILL.md` file with:
+- **Frontmatter**: name + description (triggers skill discovery)
+- **Sections**: Overview → When to Use → Core Pattern (Before/After) → Quick Reference → Implementation → Common Mistakes → Real-World Impact → Related Skills
+
+Skills cross-reference within their platform via `Related Skills` sections.
 
 ## License
 
