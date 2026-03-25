@@ -1,0 +1,40 @@
+{
+  "name": "linkedin-skills",
+  "description": "Complete LinkedIn content creation, personal branding, and growth skills for AI coding agents",
+  "owner": {
+    "name": "iamtouchskyer",
+    "url": "https://github.com/iamtouchskyer"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-complete-skills",
+      "description": "21 LinkedIn skills covering content creation, personal branding, engagement growth, analytics, and marketing",
+      "version": "0.1.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "skills/01-content-creation/post-writing",
+        "skills/01-content-creation/article-writing",
+        "skills/01-content-creation/hook-techniques",
+        "skills/01-content-creation/hashtag-strategy",
+        "skills/01-content-creation/visual-content",
+        "skills/02-personal-brand/profile-optimization",
+        "skills/02-personal-brand/positioning-strategy",
+        "skills/02-personal-brand/thought-leadership",
+        "skills/02-personal-brand/personal-ip",
+        "skills/03-engagement-growth/comment-strategy",
+        "skills/03-engagement-growth/networking-tactics",
+        "skills/03-engagement-growth/algorithm-understanding",
+        "skills/03-engagement-growth/publishing-timing",
+        "skills/03-engagement-growth/engagement-sequences",
+        "skills/04-analytics/linkedin-analytics",
+        "skills/04-analytics/content-performance",
+        "skills/04-analytics/competitor-analysis",
+        "skills/05-marketing/b2b-content-marketing",
+        "skills/05-marketing/newsletter-strategy",
+        "skills/05-marketing/lead-generation",
+        "skills/05-marketing/paid-advertising"
+      ]
+    }
+  ]
+}
