@@ -1,6 +1,6 @@
 ---
 name: reels-strategy
-description: "Use when creating Instagram Reels — covers 15-90s vertical video, trending audio, hook-in-first-second techniques, text overlays, and editing for maximum reach"
+description: "Use when creating Instagram Reels — covers vertical video up to 3 minutes, trending audio, hook-in-first-second techniques, text overlays, and editing for maximum reach"
 ---
 
 # Instagram Reels Strategy
@@ -39,7 +39,8 @@ Reels are Instagram's highest-reach content format. Instagram actively pushes Re
 | Element | Guideline |
 |---------|-----------|
 | Aspect ratio | 9:16 vertical (1080×1920) |
-| Length sweet spot | 15-30 seconds (for reach), up to 90s for tutorials |
+| Maximum length | Up to 3 minutes (since 2024) |
+| Length sweet spot | 15-30 seconds (for reach), 60-90s for tutorials |
 | Hook window | First 1-3 seconds (determines if people keep watching) |
 | Audio | Trending audio boosts distribution; original audio for talking head |
 | Text overlays | Large text (readable without full-screen), high contrast |

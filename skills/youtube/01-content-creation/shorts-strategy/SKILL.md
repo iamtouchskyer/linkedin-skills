@@ -121,6 +121,7 @@ Use Shorts to drive long-form viewership:
 - Looping Shorts get 2-3x the effective watch time of non-looping ones
 - Shorts viewers who convert to long-form viewers are highly engaged subscribers
 - Trending sounds can 5-10x a Short's reach compared to original audio
+- **Monetization**: Since Feb 2023, YouTube shares ad revenue from Shorts — creators earn from ads shown between Shorts in the feed. Typical RPM is $0.01-0.07 per 1K views (lower than long-form but volume compensates)
 
 **Key metric**: Completion rate (% of viewers who watch the entire Short). Above 70% completion = strong performance. Shorts with high completion rates get pushed to more viewers in the Shorts feed.
 

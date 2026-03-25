@@ -142,7 +142,7 @@ Never be uploading day-of:
 
 **Related Skills**:
 - **REQUIRED**: engagement-sequences (timing feeds into the first-48-hour strategy)
-- algorithm-understanding (upload timing affects initial algorithm wave)
+- **REQUIRED**: algorithm-understanding (upload timing affects initial algorithm wave)
 - comment-strategy (must be present for first-2-hour comment replies)
 - youtube-analytics (data tells you when YOUR audience is online)
 - shorts-strategy (Shorts can have different optimal posting times)

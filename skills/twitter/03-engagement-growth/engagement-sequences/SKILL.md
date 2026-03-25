@@ -153,6 +153,6 @@ Final check of the day:
 **Related Skills**:
 - **REQUIRED**: reply-strategy (replies are the backbone of the sequence)
 - **REQUIRED**: publishing-timing (timing each phase for maximum impact)
-- algorithm-understanding (the sequence is designed to work with the algorithm)
+- **REQUIRED**: algorithm-understanding (the sequence is designed to work with the algorithm)
 - networking-tactics (DM phase builds relationships)
 - tweet-writing (content quality powers the entire sequence)

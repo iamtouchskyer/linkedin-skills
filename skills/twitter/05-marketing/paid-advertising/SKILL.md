@@ -1,6 +1,6 @@
 ---
 name: paid-advertising
-description: "Use when running Twitter/X Ads — covers promoted tweets, follower campaigns, conversion campaigns, targeting options, and budget optimization"
+description: "Use when running Twitter/X Ads — covers promoted ads, follower campaigns, conversion campaigns, targeting options, and budget optimization"
 ---
 
 # Twitter/X Paid Advertising
@@ -41,7 +41,7 @@ Twitter Ads are less sophisticated than Meta or LinkedIn ads but have unique adv
 
 | Ad Format | Best For | Avg CPC |
 |-----------|----------|---------|
-| Promoted Tweet | Amplifying organic content, awareness | $0.50-2.00 |
+| Promoted Ad | Amplifying organic content, awareness | $0.50-2.00 |
 | Follower Campaign | Growing targeted followers | $2-4 per follower |
 | Website Click Campaign | Driving traffic to landing page | $1-5 |
 | Conversion Campaign | Signups, purchases, leads | $3-10 per conversion |
@@ -69,7 +69,7 @@ Twitter offers these objectives:
 - Metric: CPA, conversion rate
 - Budget: $1,500+/month (need volume for optimization)
 
-**For most small-to-mid businesses**: Start with Promoted Tweets (amplify organic winners) → then layer in Conversion campaigns.
+**For most small-to-mid businesses**: Start with Promoted Ads (amplify organic winners) → then layer in Conversion campaigns.
 
 ### Step 2: Targeting
 
@@ -107,7 +107,7 @@ Twitter's targeting options:
 
 **The #1 rule**: Your best ads are your best organic tweets.
 
-**Promoted Tweet strategy**:
+**Promoted Ad strategy**:
 1. Post organically first
 2. Wait 24-48 hours — see which tweets get the best engagement
 3. Promote the winners — they're already proven to resonate
@@ -193,4 +193,4 @@ Run this optimization cycle weekly:
 - visual-content (ad creative design)
 - lead-generation (ads accelerate the lead system)
 - twitter-analytics (measuring campaign performance)
-- content-performance (top organic tweets become top promoted tweets)
+- content-performance (top organic tweets become top promoted ads)

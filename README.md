@@ -105,6 +105,10 @@ Each skill is a `SKILL.md` file with:
 
 Skills cross-reference within their platform via `Related Skills` sections.
 
+## Data Disclaimer
+
+Benchmark data (CPC, CPM, engagement rates, conversion rates) in these skills reflect approximate industry averages as of early 2025. Social media platforms change rapidly — always verify current numbers against your own analytics. Actual performance varies significantly by industry, audience, region, and account size.
+
 ## License
 
 MIT

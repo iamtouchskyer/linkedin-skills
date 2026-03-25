@@ -115,9 +115,10 @@ Your profile photo appears at 40px in feeds and DMs. It MUST be recognizable at 
 
 ### Step 4: Link-in-Bio Setup
 
-Instagram allows one link. Use a link-in-bio tool to maximize it.
+Instagram now allows up to 5 links in your bio natively. You can also use a link-in-bio tool for more flexibility.
 
-**Recommended tools**: Linktree, Stan Store, Beacons, or a custom landing page
+**Native links**: Add up to 5 URLs directly in your profile's bio section
+**Link-in-bio tools** (for more than 5 or custom branding): Linktree, Stan Store, Beacons, or a custom landing page
 
 **Link-in-bio structure** (3-5 links max):
 1. **Primary CTA**: Free resource, lead magnet, or newsletter signup (top position)

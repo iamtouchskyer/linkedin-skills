@@ -129,6 +129,6 @@ Push for a second wave of engagement:
 **Related Skills**:
 - **REQUIRED**: comment-strategy (comment engagement is the core of the first 48 hours)
 - **REQUIRED**: publishing-timing (when you upload determines when the sequence starts)
-- algorithm-understanding (engagement sequences feed the algorithm's distribution waves)
+- **REQUIRED**: algorithm-understanding (engagement sequences feed the algorithm's distribution waves)
 - shorts-strategy (Shorts clips are a key second-wave tactic)
 - newsletter-strategy (email list is a powerful first-hour traffic driver)

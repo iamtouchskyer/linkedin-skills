@@ -69,7 +69,7 @@ Twitter's algorithm decides who sees your tweets. Understanding it is the differ
 
 ### Step 2: How the Algorithm Ranks Tweets
 
-Twitter's algorithm (open-sourced in 2023) weighs signals roughly in this order:
+Twitter's algorithm (partially open-sourced in 2023, but significantly modified since) weighs signals roughly in this order:
 
 1. **Replies** (strongest signal — indicates conversation)
 2. **Retweets** (amplification — exposes to new audiences)
